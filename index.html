@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Filter & Sort</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🛍️ Product Store</h1>
+
+    <!-- Filter Section -->
+    <div class="controls">
+      <label for="category">Filter by Category:</label>
+      <select id="category">
+        <option value="all">All</option>
+        <option value="Electronics">Electronics</option>
+        <option value="Clothing">Clothing</option>
+        <option value="Books">Books</option>
+      </select>
+
+      <label for="price">Filter by Price:</label>
+      <select id="price">
+        <option value="all">All</option>
+        <option value="low">Under 1000</option>
+        <option value="medium">1000 - 5000</option>
+        <option value="high">Above 5000</option>
+      </select>
+
+      <label for="sort">Sort by:</label>
+      <select id="sort">
+        <option value="none">None</option>
+        <option value="priceLowHigh">Price: Low → High</option>
+        <option value="priceHighLow">Price: High → Low</option>
+        <option value="ratingHighLow">Rating: High → Low</option>
+        <option value="ratingLowHigh">Rating: Low → High</option>
+      </select>
+    </div>
+
+    <!-- Product Display -->
+    <div id="product-list" class="product-list"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
